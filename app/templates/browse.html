@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <h1>Browse Archive</h1>
+  <ul>
+    {% for item in data %}
+      <li>
+        <h2><a href="{{ item.url }}">{{ item.title }}</a></h2>
+        <p>{{ item.description }}</p>
+      </li>
+    {% endfor %}
+  </ul>
+{% endblock %}
